@@ -706,11 +706,11 @@
       legalModal: {
         close: "Close legal notice",
         eyebrow: "EL DJOUAL DISTRIBUTION · LEGAL INFORMATION",
-        title: "Legal Notice (Mentions légales)",
+        title: "Legal Notice",
         siteLabel: "Website:",
         updatedLabel: "Last updated:",
         updatedDate: "November 26, 2026",
-        refNote: "Official legal notice published in French under Algerian law."
+        refNote: "English translation provided for informational purposes only. In the event of any discrepancy or dispute, the original French version shall prevail."
       },
       whatsapp: {
         nav: `Hello ${STORE.name}, I have a question.`,
@@ -1104,11 +1104,11 @@
       legalModal: {
         close: "إغلاق البيانات القانونية",
         eyebrow: "EL DJOUAL DISTRIBUTION · المعلومات القانونية",
-        title: "البيانات القانونية (Mentions légales)",
+        title: "البيانات القانونية",
         siteLabel: "الموقع الإلكتروني:",
         updatedLabel: "آخر تحديث:",
         updatedDate: "26 نوفمبر 2026",
-        refNote: "النص القانوني الرسمي المرجعي باللغة الفرنسية وفق التشريع الجزائري."
+        refNote: "تُقدَّم هذه الترجمة العربية لأغراض إعلامية فقط. وفي حال وجود أي اختلاف أو نزاع، يُعتدّ بالنص الفرنسي الأصلي كمرجع رسمي."
       },
       whatsapp: {
         nav: `مرحباً ${STORE.name}، لدي استفسار.`,
@@ -1774,6 +1774,173 @@
   });
 
   // Legal Notice (Mentions légales) popup modal opened from the footer.
+  const LEGAL_DOC_FR = $("#legalDocument") ? $("#legalDocument").innerHTML : "";
+  const LEGAL_DOCS = {
+    fr: LEGAL_DOC_FR,
+    en: `
+      <p class="legal-intro">This Legal Notice is intended to inform visitors of the website about the identity of the publisher, the general conditions of use of the website, and the main responsibilities associated with browsing it.</p>
+
+      <section class="legal-article">
+        <h3><span>01</span> Website Publisher</h3>
+        <p>The website <strong class="ltr-num">www.eldjoual.com</strong> is published by: ( to be completed )</p>
+        <ul class="legal-list">
+          <li><strong>Trade name:</strong> EL DJOUAL DISTRIBUTION</li>
+          <li><strong>Activity:</strong> Distribution of mobile phones and Samsung products in Algeria.</li>
+          <li><strong>Registered office address:</strong> 03 rue Mohamed Madour, Belle Vue, El Harrach, Algiers, Algeria.</li>
+          <li><strong>Email address:</strong> <a class="ltr-num" href="mailto:contact@eldjoual.com">contact@eldjoual.com</a></li>
+          <li><strong>Phone:</strong> <a class="ltr-num" href="tel:+213563516895">+213 563 516 895</a></li>
+        </ul>
+      </section>
+
+      <section class="legal-article">
+        <h3><span>02</span> Publication Director</h3>
+        <p>The Publication Director is responsible for the content published on the website, within the limits provided by applicable regulations.</p>
+      </section>
+
+      <section class="legal-article">
+        <h3><span>03</span> Website Hosting</h3>
+        <p><strong>Hosting provider:</strong> IONOS.</p>
+        <p><strong>Reference entity and address published by IONOS:</strong> <span class="ltr-num">IONOS SE, Elgendorfer Straße 57, 56410 Montabaur, Germany</span>.</p>
+        <p>This address corresponds to the institutional details published by IONOS SE. It is advisable to verify on the hosting contract or invoice whether the contractual provider is another entity within the IONOS group and, if applicable, replace these details with those stated on the contractual document.</p>
+      </section>
+
+      <section class="legal-article">
+        <h3><span>04</span> Purpose and Activity of the Website</h3>
+        <p>The website <strong class="ltr-num">www.eldjoual.com</strong> is a presentation and catalog consultation website intended primarily for professionals and business partners.</p>
+        <p>In particular, it showcases the products distributed by EL DJOUAL DISTRIBUTION and enables visitors to contact the sales team to obtain information, stock availability, or a commercial quotation.</p>
+        <p>As of today, the website does not constitute an online payment platform. Orders and their commercial terms are handled directly with the sales team and confirmed through the appropriate commercial documents.</p>
+      </section>
+
+      <section class="legal-article">
+        <h3><span>05</span> Intellectual Property</h3>
+        <p>All elements accessible on the website, including texts, visuals, photographs, logos, graphic elements, documents, and their layout, are protected by applicable intellectual property laws.</p>
+        <p>Any reproduction, representation, adaptation, distribution, or exploitation, in whole or in part, without the prior written authorization of the respective rights holder, is prohibited, subject to exceptions provided by law.</p>
+        <p>Third-party trademarks, trade names, and logos mentioned or displayed on the website remain the property of their respective owners. Mentioning Samsung and/or displaying Samsung products serves solely to identify the relevant products and does not, in itself, imply that EL DJOUAL DISTRIBUTION is a subsidiary of Samsung or holds an official representation mandate.</p>
+      </section>
+
+      <section class="legal-article">
+        <h3><span>06</span> Liability</h3>
+        <p>EL DJOUAL DISTRIBUTION strives to provide information on the website that is as accurate and up to date as possible. However, the information, photographs, specifications, references, availability, and pricing indications presented may be modified or withdrawn at any time and are communicated subject to confirmation by the sales team.</p>
+        <p>Catalog information is provided for informational purposes only and does not, in itself, constitute a binding offer or commitment to sell.</p>
+        <p>EL DJOUAL DISTRIBUTION cannot be held liable for any temporary interruption of the website, technical malfunction, incompatibility, or damage resulting from the use of the internet network, within the limits permitted by applicable regulations.</p>
+      </section>
+
+      <section class="legal-article">
+        <h3><span>07</span> Personal Data</h3>
+        <p>Personal data communicated by visitors, particularly through forms or contact details, are used solely to process inquiries, ensure commercial follow-up and correspondence with the persons concerned, and comply with applicable legal obligations.</p>
+        <p>Data subjects may exercise the rights granted to them under applicable Algerian personal data protection legislation, in particular Law No. 18-07 of June 10, 2018, as amended and supplemented, notably by Law No. 25-11 of July 24, 2025.</p>
+        <p>For any request relating to personal data, visitors may contact EL DJOUAL DISTRIBUTION at the following address: <a class="ltr-num" href="mailto:contact@eldjoual.com">contact@eldjoual.com</a>.</p>
+        <p>Detailed terms regarding the collection, use, retention, and exercise of rights must be specified in a privacy policy accessible from the website.</p>
+      </section>
+
+      <section class="legal-article">
+        <h3><span>08</span> Hyperlinks</h3>
+        <p>The website may contain links to third-party websites or services. EL DJOUAL DISTRIBUTION exercises no control over these external resources and cannot be held liable for their content, availability, or practices.</p>
+      </section>
+
+      <section class="legal-article">
+        <h3><span>09</span> Governing Law</h3>
+        <p>This Legal Notice is governed by Algerian law. Any dispute relating to the use of the website shall be handled in accordance with the rules of jurisdiction applicable in Algeria.</p>
+      </section>
+
+      <section class="legal-article">
+        <h3><span>10</span> Contact</h3>
+        <p>For any question regarding the website or this Legal Notice, you may contact:</p>
+        <div class="legal-contact-card">
+          <strong>EL DJOUAL DISTRIBUTION</strong>
+          <span>03 rue Mohamed Madour, Belle Vue, El Harrach, Algiers, Algeria</span>
+          <span>Email: <a class="ltr-num" href="mailto:contact@eldjoual.com">contact@eldjoual.com</a></span>
+          <span>Phone: <a class="ltr-num" href="tel:+213563516895">+213 563 516 895</a></span>
+        </div>
+      </section>
+    `,
+    ar: `
+      <p class="legal-intro">تهدف هذه البيانات القانونية إلى إعلام زوار الموقع بهوية الناشر، والشروط العامة لاستخدام الموقع، والمسؤوليات الرئيسية المرتبطة بتصفحه.</p>
+
+      <section class="legal-article">
+        <h3><span>01</span> ناشر الموقع</h3>
+        <p>يُشرف على نشر الموقع الإلكتروني <strong class="ltr-num">www.eldjoual.com</strong>: ( يُملأ لاحقاً )</p>
+        <ul class="legal-list">
+          <li><strong>التسمية التجارية:</strong> EL DJOUAL DISTRIBUTION</li>
+          <li><strong>النشاط:</strong> توزيع الهواتف المحمولة ومنتجات سامسونج في الجزائر.</li>
+          <li><strong>عنوان المقر الاجتماعي:</strong> 03 شارع محمد مدور، بيل فيو، الحراش، الجزائر العاصمة، الجزائر.</li>
+          <li><strong>البريد الإلكتروني:</strong> <a class="ltr-num" href="mailto:contact@eldjoual.com">contact@eldjoual.com</a></li>
+          <li><strong>الهاتف:</strong> <a class="ltr-num" href="tel:+213563516895">+213 563 516 895</a></li>
+        </ul>
+      </section>
+
+      <section class="legal-article">
+        <h3><span>02</span> مدير النشر</h3>
+        <p>يتحمل مدير النشر مسؤولية المحتويات المنشورة على الموقع، في الحدود المنصوص عليها في التشريع والتنظيم المعمول بهما.</p>
+      </section>
+
+      <section class="legal-article">
+        <h3><span>03</span> استضافة الموقع</h3>
+        <p><strong>مزوّد الاستضافة:</strong> IONOS.</p>
+        <p><strong>الكيان والعنوان المرجعي المنشور من طرف IONOS:</strong> <span class="ltr-num">IONOS SE, Elgendorfer Straße 57, 56410 Montabaur</span>، ألمانيا.</p>
+        <p>يتوافق هذا العنوان مع البيانات المؤسسية المنشورة من طرف IONOS SE. ويُستحسن التحقق من عقد أو فاتورة الاستضافة مما إذا كان المتعاقد هو كيان آخر تابع لمجموعة IONOS، وعند الاقتضاء استبدال هذه البيانات بتلك الواردة في الوثيقة التعاقدية.</p>
+      </section>
+
+      <section class="legal-article">
+        <h3><span>04</span> موضوع الموقع ونشاطه</h3>
+        <p>يُعدّ الموقع <strong class="ltr-num">www.eldjoual.com</strong> موقعاً تعريفياً وللاطلاع على الكتالوج، موجهاً أساساً للمهنيين والشركاء التجاريين.</p>
+        <p>ويتيح على وجه الخصوص عرض المنتجات التي توزعها شركة EL DJOUAL DISTRIBUTION والتواصل مع الفريق التجاري للحصول على المعلومات، ومعرفة التوفر، أو طلب عرض تجاري.</p>
+        <p>لا يُعدّ الموقع، إلى غاية اليوم، منصة للدفع الإلكتروني. وتُعالج الطلبات وشروطها التجارية مباشرةً مع الفريق التجاري وتُؤكَّد عبر الوثائق التجارية المناسبة.</p>
+      </section>
+
+      <section class="legal-article">
+        <h3><span>05</span> الملكية الفكرية</h3>
+        <p>تخضع جميع العناصر المتاحة على الموقع، ولا سيما النصوص والصور الفوتوغرافية والمرئيات والشعارات والعناصر الغرافيكية والوثائق وتنسيقها، للحماية بموجب القواعد المعمول بها في مجال الملكية الفكرية.</p>
+        <p>يُمنع أي نسخ أو تمثيل أو تعديل أو نشر أو استغلال، كلي أو جزئي، دون ترخيص كتابي مسبق من صاحب الحقوق، باستثناء الاستثناءات المنصوص عليها قانوناً.</p>
+        <p>تبقى العلامات التجارية والأسماء التجارية والشعارات التابعة لأطراف ثالثة والمذكورة أو المعروضة على الموقع ملكاً لأصحابها المعنيين. ويهدف ذكر سامسونج و/أو عرض منتجات سامسونج إلى التعريف بالمنتجات المعنية فحسب، ولا يعني بحد ذاته أن EL DJOUAL DISTRIBUTION شركة فرعية تابعة لسامسونج أو أنها تحوز وكالة تمثيل رسمية.</p>
+      </section>
+
+      <section class="legal-article">
+        <h3><span>06</span> المسؤولية</h3>
+        <p>تحرص EL DJOUAL DISTRIBUTION على تقديم معلومات دقيقة ومحيّنة قدر الإمكان على الموقع. ومع ذلك، فإن المعلومات والصور والخصائص والمراجع والتوفر والمؤشرات السعرية المعروضة قابلة للتعديل أو السحب في أي وقت، وتُقدَّم رهناً بتأكيد الفريق التجاري.</p>
+        <p>تُقدَّم معلومات الكتالوج على سبيل الإرشاد فقط ولا تشكّل بحد ذاتها عرضاً ملزماً أو التزاماً بالبيع.</p>
+        <p>لا تتحمل EL DJOUAL DISTRIBUTION أي مسؤولية عن انقطاع مؤقت للموقع، أو خلل تقني، أو عدم توافق، أو أي ضرر ناتج عن استخدام شبكة الإنترنت، وذلك في الحدود المسموح بها بموجب التنظيم المعمول به.</p>
+      </section>
+
+      <section class="legal-article">
+        <h3><span>07</span> المعطيات ذات الطابع الشخصي</h3>
+        <p>تُستخدم المعطيات الشخصية التي يقدّمها الزوار، ولا سيما عبر الاستمارات أو بيانات الاتصال، حصراً في إطار معالجة الطلبات، والمتابعة التجارية، والتواصل مع المعنيين، وكذلك للوفاء بالالتزامات القانونية المعمول بها.</p>
+        <p>يمكن للأشخاص المعنيين ممارسة الحقوق المعترف لهم بها بموجب التشريع الجزائري المعمول به في مجال حماية المعطيات ذات الطابع الشخصي، ولا سيما القانون رقم 18-07 المؤرخ في 10 جوان 2018، المعدّل والمتمّم، لا سيما بموجب القانون رقم 25-11 المؤرخ في 24 جويلية 2025.</p>
+        <p>لأي طلب يتعلق بالمعطيات الشخصية، يمكن للزوار التواصل مع EL DJOUAL DISTRIBUTION على العنوان التالي: <a class="ltr-num" href="mailto:contact@eldjoual.com">contact@eldjoual.com</a>.</p>
+        <p>تُوضَّح الكيفيات التفصيلية لجمع المعطيات واستخدامها وحفظها وممارسة الحقوق ضمن سياسة خصوصية متاحة عبر الموقع.</p>
+      </section>
+
+      <section class="legal-article">
+        <h3><span>08</span> الروابط التشعبية</h3>
+        <p>قد يتضمن الموقع روابط تحيل إلى مواقع إلكترونية أو خدمات تابعة لأطراف ثالثة. لا تمارس EL DJOUAL DISTRIBUTION أي رقابة على هذه الموارد الخارجية ولا تتحمل أي مسؤولية عن محتواها أو توفرها أو ممارساتها.</p>
+      </section>
+
+      <section class="legal-article">
+        <h3><span>09</span> القانون الواجب التطبيق</h3>
+        <p>تخضع هذه البيانات القانونية للقانون الجزائري. ويُعالج أي نزاع يتعلق باستخدام الموقع وفقاً لقواعد الاختصاص القضائي المعمول بها في الجزائر.</p>
+      </section>
+
+      <section class="legal-article">
+        <h3><span>10</span> الاتصال</h3>
+        <p>لأي استفسار يتعلق بالموقع أو بهذه البيانات القانونية، يمكنكم التواصل مع:</p>
+        <div class="legal-contact-card">
+          <strong>EL DJOUAL DISTRIBUTION</strong>
+          <span>03 شارع محمد مدور، بيل فيو، الحراش، الجزائر العاصمة، الجزائر</span>
+          <span>البريد الإلكتروني: <a class="ltr-num" href="mailto:contact@eldjoual.com">contact@eldjoual.com</a></span>
+          <span>الهاتف: <a class="ltr-num" href="tel:+213563516895">+213 563 516 895</a></span>
+        </div>
+      </section>
+    `
+  };
+
+  function renderLegalDocument() {
+    const container = $("#legalDocument");
+    if (!container) return;
+    container.innerHTML = LEGAL_DOCS[currentLang] || LEGAL_DOCS.fr;
+    container.setAttribute("lang", currentLang);
+    container.setAttribute("dir", currentLang === "ar" ? "rtl" : "ltr");
+  }
+
   function openLegalModal() {
     closeEmailModal();
     closeAboutModal();
@@ -2192,6 +2359,7 @@
     }
 
     updateWhatsAppLinks();
+    renderLegalDocument();
     renderHero(!initial);
     renderShowcase(initial);
     renderPartnerGrid(activePartnerSector);

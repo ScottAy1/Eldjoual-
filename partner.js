@@ -72,16 +72,19 @@
         actTelecom: "Télécoms & Technologies",
         actIndustry: "Énergie, Industrie & Agro",
         actOther: "Autre secteur",
-        taxId: "Registre de commerce / NIF (optionnel)",
-        taxIdPh: "RC ou NIF",
         needs: "Produits & volumes souhaités",
         needsPh: "Ex. Gamme Galaxy A, accessoires originaux, quantité mensuelle estimée...",
         message: "Message / Détails complémentaires",
         messagePh: "Présentez votre activité et vos besoins commerciaux...",
         submit: "Envoyer la demande par e-mail",
         hint: "Destination : commercial@eldjoual.com",
+        acceptCgv: 'J’ai pris connaissance et j’accepte les <a href="conditions-generales.html" target="_blank" rel="noopener noreferrer">Conditions Générales d’Utilisation et de Vente (CGU/CGV)</a> d’EL DJOUAL DISTRIBUTION. *',
         errRequired: "Veuillez remplir tous les champs obligatoires marqués d’un *.",
-        errEmail: "Veuillez saisir une adresse e-mail valide."
+        errEmail: "Veuillez saisir une adresse e-mail valide.",
+        errAcceptCgv: "Veuillez accepter les Conditions Générales d’Utilisation et de Vente (CGU/CGV) avant d’envoyer votre demande."
+      },
+      footer: {
+        cgv: "CGU / CGV"
       },
       result: {
         eyebrow: "DEMANDE PRÊTE À L’ENVOI",
@@ -105,7 +108,6 @@
           wilaya: "Wilaya",
           address: "Adresse",
           activity: "Type d'activité",
-          taxId: "RC / NIF",
           needs: "Produits & volumes",
           message: "Message"
         },
@@ -175,16 +177,19 @@
         actTelecom: "Telecoms & Technology",
         actIndustry: "Energy, Industry & Agri-Food",
         actOther: "Other sector",
-        taxId: "Commercial Register / Tax ID (optional)",
-        taxIdPh: "RC or NIF",
         needs: "Products & expected volumes",
         needsPh: "e.g. Galaxy A series, original accessories, estimated monthly quantity...",
         message: "Message / Additional details",
         messagePh: "Tell us about your business and commercial needs...",
         submit: "Send application by email",
         hint: "Recipient: commercial@eldjoual.com",
+        acceptCgv: 'I have read and accept the <a href="conditions-generales.html" target="_blank" rel="noopener noreferrer">Terms of Use and B2B Terms of Sale (CGU/CGV)</a> of EL DJOUAL DISTRIBUTION. *',
         errRequired: "Please fill in all required fields marked with *.",
-        errEmail: "Please enter a valid email address."
+        errEmail: "Please enter a valid email address.",
+        errAcceptCgv: "Please accept the Terms of Use and Sale (CGU/CGV) before submitting your application."
+      },
+      footer: {
+        cgv: "Terms (CGU / CGV)"
       },
       result: {
         eyebrow: "READY TO SEND",
@@ -208,7 +213,6 @@
           wilaya: "Wilaya",
           address: "Address",
           activity: "Business type",
-          taxId: "RC / Tax ID",
           needs: "Products & volumes",
           message: "Message"
         },
@@ -278,16 +282,19 @@
         actTelecom: "الاتصالات والتكنولوجيا",
         actIndustry: "الطاقة والصناعة والأغذية",
         actOther: "قطاع آخر",
-        taxId: "السجل التجاري / الرقم الجبائي (اختياري)",
-        taxIdPh: "السجل التجاري أو NIF",
         needs: "المنتجات والكميات المطلوبة",
         needsPh: "مثال: سلسلة Galaxy A، إكسسوارات أصلية، الكمية الشهرية التقديرية...",
         message: "رسالة / تفاصيل إضافية",
         messagePh: "قدّم نبذة عن نشاطك واحتياجاتك التجارية...",
         submit: "إرسال الطلب عبر البريد الإلكتروني",
         hint: "المستلم: commercial@eldjoual.com",
+        acceptCgv: 'أقرّ بأنني اطّلعت وأوافق على <a href="conditions-generales.html" target="_blank" rel="noopener noreferrer">الشروط العامة للاستخدام والبيع (CGU/CGV)</a> الخاصة بـ EL DJOUAL DISTRIBUTION. *',
         errRequired: "يرجى ملء جميع الحقول الإلزامية التي تحمل علامة *.",
-        errEmail: "يرجى إدخال عنوان بريد إلكتروني صحيح."
+        errEmail: "يرجى إدخال عنوان بريد إلكتروني صحيح.",
+        errAcceptCgv: "يرجى الموافقة على الشروط العامة للاستخدام والبيع (CGU/CGV) قبل إرسال طلبك."
+      },
+      footer: {
+        cgv: "الشروط العامة (CGU/CGV)"
       },
       result: {
         eyebrow: "الطلب جاهز للإرسال",
@@ -311,7 +318,6 @@
           wilaya: "الولاية",
           address: "العنوان",
           activity: "طبيعة النشاط",
-          taxId: "السجل التجاري / NIF",
           needs: "المنتجات والكميات",
           message: "الرسالة"
         },
@@ -417,7 +423,6 @@
       `${t.labels.wilaya}: ${data.wilaya}`,
       `${t.labels.address}: ${data.address}`,
       `${t.labels.activity}: ${activityLabel}`,
-      data.taxId ? `${t.labels.taxId}: ${data.taxId}` : null,
       data.needs ? `${t.labels.needs}: ${data.needs}` : null,
       data.message ? `\n${t.labels.message}:\n${data.message}` : null
     ].filter(Boolean);
@@ -464,7 +469,6 @@
         wilaya: $("#wilaya").value.trim(),
         address: $("#address").value.trim(),
         activity: $("#activity").value.trim(),
-        taxId: $("#taxId").value.trim(),
         needs: $("#needs").value.trim(),
         message: $("#message").value.trim()
       };
@@ -477,6 +481,13 @@
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) {
         errorEl.textContent = dict.form.errEmail;
         errorEl.hidden = false;
+        return;
+      }
+      const acceptBox = $("#acceptCgv");
+      if (acceptBox && !acceptBox.checked) {
+        errorEl.textContent = dict.form.errAcceptCgv;
+        errorEl.hidden = false;
+        acceptBox.focus();
         return;
       }
 

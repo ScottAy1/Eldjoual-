@@ -175,7 +175,7 @@
             <path d="m8 12 2.2 2.2a2 2 0 0 0 2.8 0l1-1"/><path d="m14 13 1.2 1.2a2 2 0 0 0 2.8 0l2-2a2 2 0 0 0 0-2.8l-3-3a2 2 0 0 0-2.8 0L13 7.6"/><path d="m10 11-1.2-1.2a2 2 0 0 0-2.8 0l-2 2a2 2 0 0 0 0 2.8l3 3a2 2 0 0 0 2.8 0L11 16.4"/><path d="m8 6 1-1a2 2 0 0 1 2.8 0l3 3"/>
           </svg>
           <h3 data-i18n="trust.b2bTitle">Tarifs B2B compétitifs</h3>
-          <p data-i18n="trust.b2bDesc">Prix négociés pour professionnels &amp; revendeurs</p>
+          <p data-i18n="trust.b2bDesc">Offres dédiées aux professionnels &amp; revendeurs</p>
         </article>
         <article class="trust-item">
           <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -213,7 +213,7 @@
       </div>
       <article class="service-sav" aria-labelledby="serviceSavTitle">
         <h3 id="serviceSavTitle" data-i18n="sav.title">Service Après-Vente (SAV) Samsung</h3>
-        <p data-i18n="sav.p1">Les matériels Samsung sont garantis un an pièces et main-d'œuvre, à l'exclusion des dommages décrits dans nos Conditions Générales de Vente.</p>
+        <p data-i18n-html="sav.p1">Les matériels Samsung sont garantis un an pièces et main-d'œuvre, à l'exclusion des dommages décrits dans nos <a href="conditions-generales.html#article-9">Conditions Générales de Vente</a>.</p>
         <p data-i18n-html="sav.p2">Le matériel est à retourner directement au centre de réparation suivant :<br>
           <strong>MYME TELECOMMUNICATION</strong><br>
           Av. des Frères Abdeslami, Kouba<br>
@@ -344,7 +344,7 @@
           <article class="partner-pillar">
             <span class="partner-pillar-num">02</span>
             <h3 data-i18n="becomePartner.p2Title">Conditions commerciales B2B</h3>
-            <p data-i18n="becomePartner.p2Desc">Tarifs professionnels compétitifs, remises volume et devis rapides adaptés aux revendeurs et flottes d’entreprises.</p>
+            <p data-i18n="becomePartner.p2Desc">Offres professionnelles et devis rapides adaptés aux revendeurs et flottes d’entreprises.</p>
           </article>
           <article class="partner-pillar">
             <span class="partner-pillar-num">03</span>
@@ -551,15 +551,106 @@
     </div>
   </div>
 
+  <!-- Legal Notice (Mentions légales) modal opened from the footer. -->
+  <div id="legalModal" class="modal-layer legal-layer" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle" aria-hidden="true">
+    <div class="legal-panel" data-lenis-prevent>
+      <button id="closeLegal" class="modal-close" type="button" aria-label="Fermer les mentions légales" data-i18n-aria="legalModal.close">×</button>
+      <header class="legal-modal-header">
+        <p class="eyebrow" data-i18n="legalModal.eyebrow">EL DJOUAL DISTRIBUTION · INFORMATIONS LÉGALES</p>
+        <h2 id="legalModalTitle" class="legal-modal-title" data-i18n="legalModal.title">Mentions légales</h2>
+        <div class="legal-meta-bar">
+          <span><strong data-i18n="legalModal.siteLabel">Site internet :</strong> <a class="ltr-num" href="https://www.eldjoual.com" target="_blank" rel="noopener noreferrer">www.eldjoual.com</a></span>
+          <span><strong data-i18n="legalModal.updatedLabel">Dernière mise à jour :</strong> <span data-i18n="legalModal.updatedDate">26 novembre 2026</span></span>
+        </div>
+        <p class="legal-ref-note" data-i18n="legalModal.refNote"></p>
+      </header>
+
+      <div class="legal-document" lang="fr" dir="ltr">
+        <p class="legal-intro">Les présentes mentions légales ont pour objet d’informer les visiteurs du site sur l’identité de l’éditeur, les conditions générales d’utilisation du site et les principales responsabilités liées à sa consultation.</p>
+
+        <section class="legal-article">
+          <h3><span>01</span> Éditeur du site</h3>
+          <p>Le site internet <strong>www.eldjoual.com</strong> est édité par : ( à remplir )</p>
+          <ul class="legal-list">
+            <li><strong>Dénomination commerciale :</strong> EL DJOUAL DISTRIBUTION</li>
+            <li><strong>Activité :</strong> distribution de téléphones mobiles et de produits Samsung en Algérie.</li>
+            <li><strong>Adresse du siège :</strong> 03 rue Mohamed Madour, Belle Vue, El Harrach, Alger, Algérie.</li>
+            <li><strong>Adresse électronique :</strong> <a href="mailto:contact@eldjoual.com">contact@eldjoual.com</a></li>
+            <li><strong>Téléphone :</strong> <a class="ltr-num" href="tel:+213563516895">+213 563 516 895</a></li>
+          </ul>
+        </section>
+
+        <section class="legal-article">
+          <h3><span>02</span> Directeur de publication</h3>
+          <p>Le directeur de publication est responsable des contenus publiés sur le site, dans les limites prévues par la réglementation applicable.</p>
+        </section>
+
+        <section class="legal-article">
+          <h3><span>03</span> Hébergement du site</h3>
+          <p><strong>Hébergeur :</strong> IONOS.</p>
+          <p><strong>Entité et adresse de référence publiées par IONOS :</strong> IONOS SE, Elgendorfer Straße 57, 56410 Montabaur, Allemagne.</p>
+          <p>Cette adresse correspond aux coordonnées institutionnelles publiées par IONOS SE. Il convient de vérifier sur le contrat ou la facture d’hébergement si le prestataire contractuel est une autre entité du groupe IONOS et, le cas échéant, de remplacer ces coordonnées par celles figurant sur le document contractuel.</p>
+        </section>
+
+        <section class="legal-article">
+          <h3><span>04</span> Objet et activité du site</h3>
+          <p>Le site <strong>www.eldjoual.com</strong> est un site de présentation et de consultation de catalogue destiné principalement aux professionnels et partenaires commerciaux.</p>
+          <p>Il permet notamment de présenter les produits distribués par EL DJOUAL DISTRIBUTION et de prendre contact avec l’équipe commerciale pour obtenir des renseignements, une disponibilité ou une proposition commerciale.</p>
+          <p>Le site ne constitue pas, à ce jour, une plateforme de paiement en ligne. Les commandes et leurs conditions commerciales sont traitées directement avec l’équipe commerciale et confirmées par les documents commerciaux appropriés.</p>
+        </section>
+
+        <section class="legal-article">
+          <h3><span>05</span> Propriété intellectuelle</h3>
+          <p>L’ensemble des éléments accessibles sur le site, notamment les textes, visuels, photographies, logos, éléments graphiques, documents et leur mise en forme, est protégé par les règles applicables en matière de propriété intellectuelle.</p>
+          <p>Toute reproduction, représentation, adaptation, diffusion ou exploitation, totale ou partielle, sans autorisation préalable écrite de leur titulaire, est interdite, sauf exceptions prévues par la loi.</p>
+          <p>Les marques, noms commerciaux et logos de tiers éventuellement cités ou représentés sur le site demeurent la propriété de leurs titulaires respectifs. La mention de Samsung et/ou la présentation de produits Samsung sert à identifier les produits concernés et ne signifie pas, à elle seule, qu’EL DJOUAL DISTRIBUTION est une filiale de Samsung ou qu’elle dispose d’un mandat de représentation officiel.</p>
+        </section>
+
+        <section class="legal-article">
+          <h3><span>06</span> Responsabilité</h3>
+          <p>EL DJOUAL DISTRIBUTION s’efforce de fournir sur le site des informations aussi exactes et actualisées que possible. Toutefois, les informations, photographies, caractéristiques, références, disponibilités et indications tarifaires présentées peuvent être modifiées ou retirées à tout moment et sont communiquées sous réserve de confirmation par l’équipe commerciale.</p>
+          <p>Les informations du catalogue sont fournies à titre indicatif et ne constituent pas, à elles seules, une offre ferme ou un engagement de vente.</p>
+          <p>EL DJOUAL DISTRIBUTION ne saurait être tenue responsable d’une interruption temporaire du site, d’un dysfonctionnement technique, d’une incompatibilité ou d’un dommage résultant de l’utilisation du réseau internet, dans les limites autorisées par la réglementation applicable.</p>
+        </section>
+
+        <section class="legal-article">
+          <h3><span>07</span> Données à caractère personnel</h3>
+          <p>Les données personnelles communiquées par les visiteurs, notamment au moyen des formulaires ou des coordonnées de contact, sont utilisées uniquement dans le cadre du traitement des demandes, du suivi commercial et des échanges avec les personnes concernées, ainsi que pour satisfaire aux obligations légales applicables.</p>
+          <p>Les personnes concernées peuvent exercer les droits qui leur sont reconnus par la réglementation algérienne applicable en matière de protection des données à caractère personnel, notamment la loi n° 18-07 du 10 juin 2018, telle que modifiée et complétée, notamment par la loi n° 25-11 du 24 juillet 2025.</p>
+          <p>Pour toute demande relative aux données personnelles, les visiteurs peuvent contacter EL DJOUAL DISTRIBUTION à l’adresse suivante : <a href="mailto:contact@eldjoual.com">contact@eldjoual.com</a>.</p>
+          <p>Les modalités détaillées de collecte, d’utilisation, de conservation et d’exercice des droits doivent être précisées dans une politique de confidentialité accessible depuis le site.</p>
+        </section>
+
+        <section class="legal-article">
+          <h3><span>08</span> Liens hypertextes</h3>
+          <p>Le site peut contenir des liens vers des sites internet ou services tiers. EL DJOUAL DISTRIBUTION n’exerce aucun contrôle sur ces ressources externes et ne peut être tenue responsable de leur contenu, de leur disponibilité ou de leurs pratiques.</p>
+        </section>
+
+        <section class="legal-article">
+          <h3><span>09</span> Droit applicable</h3>
+          <p>Les présentes mentions légales sont régies par le droit algérien. Tout différend relatif à l’utilisation du site sera traité conformément aux règles de compétence applicables en Algérie.</p>
+        </section>
+
+        <section class="legal-article">
+          <h3><span>10</span> Contact</h3>
+          <p>Pour toute question concernant le site ou les présentes mentions légales, vous pouvez contacter :</p>
+          <div class="legal-contact-card">
+            <strong>EL DJOUAL DISTRIBUTION</strong>
+            <span>03 rue Mohamed Madour, Belle Vue, El Harrach, Alger, Algérie</span>
+            <span>E-mail : <a href="mailto:contact@eldjoual.com">contact@eldjoual.com</a></span>
+            <span>Téléphone : <a class="ltr-num" href="tel:+213563516895">+213 563 516 895</a></span>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
   <footer class="site-footer">
     <div class="footer-top">
       <div>
         <a class="brand-mark footer-brand" href="#accueil">EL DJOUAL<span>.</span><small>DISTRIBUTION</small></a>
         <p class="footer-tagline" data-i18n="footer.tagline">Distributeur Samsung en Algérie · Garantie 12 mois · Livraison 69 Wilayas.</p>
-        <p class="logo-attribution" data-i18n-html="footer.attribution">
-          Logo Samsung : <a href="https://commons.wikimedia.org/wiki/File:Samsung_Orig_Wordmark_BLACK_RGB.png" target="_blank" rel="noopener noreferrer">Samsung, via Wikimedia Commons</a> ·
-          <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> (couleurs adaptées).
-        </p>
+
       </div>
       <div class="footer-contact">
         <p class="eyebrow" data-i18n="footer.explore">Explorer</p>
@@ -593,7 +684,17 @@
     </div>
     <div class="footer-bottom">
       <span>© 2026 EL DJOUAL DISTRIBUTION</span>
-      <button id="replayIntro" type="button"><span data-i18n="footer.replay">Revoir l'intro</span> <span aria-hidden="true">↗</span></button>
+      <div class="footer-bottom-actions">
+        <a href="conditions-generales.html" class="footer-legal-btn">
+          <svg class="footer-legal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          <span data-i18n="footer.cgv">CGU / CGV</span>
+        </a>
+        <button id="openLegal" class="footer-legal-btn" type="button">
+          <svg class="footer-legal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span data-i18n="footer.legal">Mentions légales</span>
+        </button>
+        <button id="replayIntro" type="button"><span data-i18n="footer.replay">Revoir l'intro</span> <span aria-hidden="true">↗</span></button>
+      </div>
     </div>
   </footer>
 

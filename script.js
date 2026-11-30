@@ -293,7 +293,7 @@
         replyTitle: "On vous répond !",
         replyDesc: 'Joignez-nous au <a class="ltr-num" href="tel:+213552856155">0552 85 61 55</a>',
         b2bTitle: "Tarifs B2B compétitifs",
-        b2bDesc: "Prix négociés pour professionnels & revendeurs",
+        b2bDesc: "Offres dédiées aux professionnels & revendeurs",
         warrantyTitle: "Garantie 12 mois",
         warrantyDesc: "Garantie officielle & service après-vente"
       },
@@ -316,7 +316,7 @@
       },
       sav: {
         title: "Service Après-Vente (SAV) Samsung",
-        p1: "Les matériels Samsung sont garantis un an pièces et main-d'œuvre, à l'exclusion des dommages décrits dans nos Conditions Générales de Vente.",
+        p1: 'Les matériels Samsung sont garantis un an pièces et main-d\'œuvre, à l\'exclusion des dommages décrits dans nos <a href="conditions-generales.html#article-9">Conditions Générales de Vente</a>.',
         p2: 'Le matériel est à retourner directement au centre de réparation suivant :<br><strong>MYME TELECOMMUNICATION</strong><br>Av. des Frères Abdeslami, Kouba<br>Tél. : <span class="ltr-num">0780 10 01 00</span><br>Site : <a href="https://mymetelecom.com" target="_blank" rel="noopener noreferrer">mymetelecom.com</a>',
         p3: "Le matériel doit être retourné avec sa boîte, accompagné d'un courrier mentionnant vos coordonnées et une description de la panne."
       },
@@ -346,7 +346,7 @@
         p1Title: "Stock officiel & continuité",
         p1Desc: "Accès direct aux gammes Samsung Galaxy authentiques et accessoires certifiés avec garantie officielle 12 mois.",
         p2Title: "Conditions commerciales B2B",
-        p2Desc: "Tarifs professionnels compétitifs, remises volume et devis rapides adaptés aux revendeurs et flottes d’entreprises.",
+        p2Desc: "Offres professionnelles et devis rapides adaptés aux revendeurs et flottes d’entreprises.",
         p3Title: "Logistique nationale 69 Wilayas",
         p3Desc: "Approvisionnement sécurisé et expéditions rapides sur tout le territoire algérien, suivis par un interlocuteur dédié.",
         p4Title: "Près de 20 ans d’expertise",
@@ -427,7 +427,18 @@
         attribution: 'Logo Samsung : <a href="https://commons.wikimedia.org/wiki/File:Samsung_Orig_Wordmark_BLACK_RGB.png" target="_blank" rel="noopener noreferrer">Samsung, via Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> (couleurs adaptées).',
         explore: "Explorer",
         follow: "Suivez-nous",
+        cgv: "CGU / CGV",
+        legal: "Mentions légales",
         replay: "Revoir l'intro"
+      },
+      legalModal: {
+        close: "Fermer les mentions légales",
+        eyebrow: "EL DJOUAL DISTRIBUTION · INFORMATIONS LÉGALES",
+        title: "Mentions légales",
+        siteLabel: "Site internet :",
+        updatedLabel: "Dernière mise à jour :",
+        updatedDate: "26 novembre 2026",
+        refNote: ""
       },
       whatsapp: {
         nav: `Bonjour ${STORE.name}, j'ai une question.`,
@@ -554,7 +565,7 @@
         replyTitle: "We’re here to help!",
         replyDesc: 'Reach us at <a class="ltr-num" href="tel:+213552856155">0552 85 61 55</a>',
         b2bTitle: "Competitive B2B Rates",
-        b2bDesc: "Negotiated pricing for businesses & resellers",
+        b2bDesc: "Dedicated offers for businesses & resellers",
         warrantyTitle: "12-Month Warranty",
         warrantyDesc: "Official warranty & after-sales service"
       },
@@ -577,7 +588,7 @@
       },
       sav: {
         title: "Samsung After-Sales Service (SAV)",
-        p1: "Samsung hardware is covered by a one-year parts and labor warranty, excluding damages described in our General Terms and Conditions of Sale.",
+        p1: 'Samsung hardware is covered by a one-year parts and labor warranty, excluding damages described in our <a href="conditions-generales.html#article-9">General Terms of Sale (CGV)</a>.',
         p2: 'Devices must be returned directly to the following authorized repair center:<br><strong>MYME TELECOMMUNICATION</strong><br>Av. des Frères Abdeslami, Kouba<br>Tel: <span class="ltr-num">0780 10 01 00</span><br>Website: <a href="https://mymetelecom.com" target="_blank" rel="noopener noreferrer">mymetelecom.com</a>',
         p3: "Equipment must be returned in its original box along with a note including your contact details and a description of the issue."
       },
@@ -607,7 +618,7 @@
         p1Title: "Official stock & continuity",
         p1Desc: "Direct access to authentic Samsung Galaxy lineups and certified accessories with an official 12-month warranty.",
         p2Title: "B2B commercial terms",
-        p2Desc: "Competitive trade pricing, volume discounts, and fast quotes tailored to resellers and corporate fleets.",
+        p2Desc: "Professional offers and fast quotes tailored to resellers and corporate fleets.",
         p3Title: "69 Wilayas logistics",
         p3Desc: "Reliable supply and fast shipping across all of Algeria, supported by a dedicated account contact.",
         p4Title: "Nearly 20 years of expertise",
@@ -688,7 +699,18 @@
         attribution: 'Samsung Logo: <a href="https://commons.wikimedia.org/wiki/File:Samsung_Orig_Wordmark_BLACK_RGB.png" target="_blank" rel="noopener noreferrer">Samsung, via Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> (adapted colors).',
         explore: "Explore",
         follow: "Follow us",
+        cgv: "Terms (CGU / CGV)",
+        legal: "Legal Notice",
         replay: "Replay intro"
+      },
+      legalModal: {
+        close: "Close legal notice",
+        eyebrow: "EL DJOUAL DISTRIBUTION · LEGAL INFORMATION",
+        title: "Legal Notice (Mentions légales)",
+        siteLabel: "Website:",
+        updatedLabel: "Last updated:",
+        updatedDate: "November 26, 2026",
+        refNote: "Official legal notice published in French under Algerian law."
       },
       whatsapp: {
         nav: `Hello ${STORE.name}, I have a question.`,
@@ -940,8 +962,8 @@
         deliveryDesc: "شحن سريع وموثوق عبر كامل التراب الوطني",
         replyTitle: "نحن في خدمتكم!",
         replyDesc: 'تواصلوا معنا على <a class="ltr-num" href="tel:+213552856155">0552 85 61 55</a>',
-        b2bTitle: "أسعار B2B تنافسية",
-        b2bDesc: "أسعار مدروسة للمحترفين والشركات والموزعين",
+        b2bTitle: "عروض B2B للمحترفين",
+        b2bDesc: "عروض مخصصة للمحترفين والشركات والموزعين",
         warrantyTitle: "ضمان 12 شهراً",
         warrantyDesc: "ضمان رسمي وخدمة ما بعد البيع معتمدة"
       },
@@ -964,7 +986,7 @@
       },
       sav: {
         title: "خدمة ما بعد البيع (SAV) سامسونج",
-        p1: "أجهزة سامسونج مضمونة لمدة سنة كاملة (قطع الغيار واليد العاملة)، باستثناء الأضرار الموضحة في شروط البيع العامة.",
+        p1: 'أجهزة سامسونج مضمونة لمدة سنة كاملة (قطع الغيار واليد العاملة)، باستثناء الأضرار الموضحة في <a href="conditions-generales.html#article-9">الشروط العامة للبيع (CGV)</a>.',
         p2: 'يُرجى إرجاع الجهاز مباشرة إلى مركز الصيانة المعتمد التالي:<br><strong>MYME TELECOMMUNICATION</strong><br>شارع الإخوة عبد السلامي، القبة<br>الهاتف: <span class="ltr-num">0780 10 01 00</span><br>الموقع: <a href="https://mymetelecom.com" target="_blank" rel="noopener noreferrer">mymetelecom.com</a>',
         p3: "يجب إرجاع الجهاز في علبته الأصلية مرفقاً برسالة تتضمن بيانات الاتصال الخاصة بكم ووصفاً للعطل."
       },
@@ -993,8 +1015,8 @@
         ctaEmail: "راسل المصلحة التجارية",
         p1Title: "مخزون رسمي واستمرارية",
         p1Desc: "وصول مباشر إلى تشكيلة سامسونج Galaxy الأصلية والإكسسوارات المعتمدة مع ضمان رسمي لمدة 12 شهراً.",
-        p2Title: "شروط تجارية B2B مميزة",
-        p2Desc: "أسعار تنافسية للمحترفين، تخفيضات للكميات وعروض أسعار سريعة للموزعين وأساطيل الشركات.",
+        p2Title: "شروط تجارية B2B مخصصة",
+        p2Desc: "عروض مهنية وعروض أسعار سريعة مصممة للموزعين وأساطيل الشركات.",
         p3Title: "لوجستيك وطني عبر 69 ولاية",
         p3Desc: "تموين آمن وشحن سريع إلى كافة أنحاء التراب الجزائري مع متابعة من مستشار تجاري مخصص.",
         p4Title: "قرابة 20 عاماً من الخبرة",
@@ -1075,7 +1097,18 @@
         attribution: 'شعار سامسونج: <a href="https://commons.wikimedia.org/wiki/File:Samsung_Orig_Wordmark_BLACK_RGB.png" target="_blank" rel="noopener noreferrer">Samsung عبر Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> (ألوان معدّلة).',
         explore: "استكشاف",
         follow: "تابعونا",
+        cgv: "الشروط العامة (CGU/CGV)",
+        legal: "البيانات القانونية",
         replay: "إعادة عرض المقدمة"
+      },
+      legalModal: {
+        close: "إغلاق البيانات القانونية",
+        eyebrow: "EL DJOUAL DISTRIBUTION · المعلومات القانونية",
+        title: "البيانات القانونية (Mentions légales)",
+        siteLabel: "الموقع الإلكتروني:",
+        updatedLabel: "آخر تحديث:",
+        updatedDate: "26 نوفمبر 2026",
+        refNote: "النص القانوني الرسمي المرجعي باللغة الفرنسية وفق التشريع الجزائري."
       },
       whatsapp: {
         nav: `مرحباً ${STORE.name}، لدي استفسار.`,
@@ -1367,7 +1400,6 @@
     `).join("");
 
     showHero(activeIndex, false);
-    startHeroTimer();
   }
 
   function showHero(index, animate = true) {
@@ -1400,9 +1432,10 @@
     });
 
     const loader = $("#heroLoaderFill");
-    loader.classList.remove("is-running");
-    void loader.offsetWidth;
-    if (!reducedMotion) loader.classList.add("is-running");
+    if (loader) {
+      loader.classList.remove("is-running");
+      loader.style.width = `${((heroIndex + 1) / slides.length) * 100}%`;
+    }
 
     if (animate) {
       const stage = $("#accueil");
@@ -1423,8 +1456,6 @@
 
   function startHeroTimer() {
     window.clearInterval(heroTimer);
-    if (reducedMotion) return;
-    heroTimer = window.setInterval(() => showHero(heroIndex + 1), 5500);
   }
 
   const heroStage = $("#accueil");
@@ -1734,6 +1765,7 @@
     if (event.key === "Escape") {
       closeEmailModal();
       closeAboutModal();
+      closeLegalModal();
       closePhone();
       closePromo();
       if ($("#mobileMenu").classList.contains("is-open")) setMobileMenuOpen(false, true);
@@ -1741,9 +1773,50 @@
     }
   });
 
+  // Legal Notice (Mentions légales) popup modal opened from the footer.
+  function openLegalModal() {
+    closeEmailModal();
+    closeAboutModal();
+    closePhone();
+    closePromo();
+    if ($("#mobileMenu").classList.contains("is-open")) setMobileMenuOpen(false);
+    lastFocus = document.activeElement;
+    setModalOpen($("#legalModal"), true);
+    $("#closeLegal").focus();
+  }
+
+  function closeLegalModal() {
+    const modal = $("#legalModal");
+    if (!modal || !modal.classList.contains("is-open")) return;
+    setModalOpen(modal, false);
+    if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
+  }
+
+  function initLegalModal() {
+    const modal = $("#legalModal");
+    const trigger = $("#openLegal");
+    if (!modal || !trigger) return;
+
+    trigger.addEventListener("click", openLegalModal);
+    $("#closeLegal").addEventListener("click", closeLegalModal);
+    $("#closeLegal").addEventListener("pointerdown", event => {
+      if (event.button === 0) {
+        event.preventDefault();
+        closeLegalModal();
+      }
+    });
+    modal.addEventListener("pointerdown", event => {
+      if (event.button === 0 && event.target === modal) closeLegalModal();
+    });
+    modal.addEventListener("click", event => {
+      if (event.target === modal) closeLegalModal();
+    });
+  }
+
   // About Us popup modal opened from the hero button.
   function openAboutModal() {
     closeEmailModal();
+    closeLegalModal();
     closePhone();
     closePromo();
     if ($("#mobileMenu").classList.contains("is-open")) setMobileMenuOpen(false);
@@ -1798,6 +1871,7 @@
 
   function openEmailModal(to, subject, body) {
     closeAboutModal();
+    closeLegalModal();
     closePhone();
     closePromo();
     if ($("#mobileMenu").classList.contains("is-open")) setMobileMenuOpen(false);
@@ -2180,6 +2254,7 @@
   // Startup.
   initStoreContact();
   initAboutModal();
+  initLegalModal();
   initEmailModal();
   initPartnerFilters();
   initSmoothScroll();

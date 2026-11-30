@@ -382,11 +382,10 @@ img { display: block; max-width: 100%; }
   grid-row: span 2;
   width: 22px;
   height: 22px;
-  border: 3px solid rgb(255 255 255 / 20%);
+  border: 3px solid rgb(255 255 255 / 22%);
   border-top-color: #0381fe;
   border-right-color: #0381fe;
   border-radius: 50%;
-  animation: heroWheelSpin .85s linear infinite;
 }
 .hero-loader-track {
   grid-column: 2 / 4;
@@ -394,8 +393,7 @@ img { display: block; max-width: 100%; }
   overflow: hidden;
   background: #111827;
 }
-.hero-loader-track i { display: block; width: 0; height: 100%; background: #0381fe; }
-.hero-loader-track i.is-running { animation: heroLoadProgress 5.5s linear forwards; }
+.hero-loader-track i { display: block; width: 25%; height: 100%; background: #0381fe; transition: width .45s var(--ease-out); }
 .hero-mission-card {
   position: absolute;
   right: max(6vw, calc((100vw - 1200px) / 2));
@@ -449,8 +447,8 @@ img { display: block; max-width: 100%; }
 .progress-number { color: rgb(255 255 255 / 56%); font-size: .6rem; font-weight: 700; }
 .progress-track.is-active .progress-number { color: #0381fe; }
 .progress-name { overflow: hidden; font-size: .56rem; font-weight: 700; letter-spacing: .05em; text-overflow: ellipsis; white-space: nowrap; }
-.progress-fill { position: absolute; inset: auto auto -1px 0; width: 0; height: 3px; background: #0381fe; }
-.progress-track.is-active .progress-fill { animation: heroLoadProgress 5.5s linear forwards; }
+.progress-fill { position: absolute; inset: auto auto -1px 0; width: 0; height: 3px; background: #0381fe; transition: width .35s var(--ease-out); }
+.progress-track.is-active .progress-fill { width: 100%; }
 .hero-controls { display: flex; gap: .45rem; }
 .hero-controls button {
   width: 38px;
@@ -2327,5 +2325,404 @@ html[lang="ar"] .partner-result-preview {
   .become-partner-actions .button,
   .partner-submit-btn {
     width: 100%;
+  }
+}
+
+/* Footer Legal Notice Button & Modal */
+.footer-bottom {
+  align-items: center;
+}
+.footer-bottom-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.15rem;
+}
+.footer-legal-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  padding: .42rem .85rem;
+  border: 1px solid #d5dbe4 !important;
+  background: #fff !important;
+  color: #17191d !important;
+  font-size: .72rem;
+  font-weight: 600;
+  transition: border-color .2s ease, background .2s ease, color .2s ease, transform .2s ease;
+}
+.footer-legal-btn:hover {
+  border-color: var(--blue) !important;
+  background: #edf5ff !important;
+  color: var(--blue-deep) !important;
+  transform: translateY(-1px);
+}
+.footer-legal-icon {
+  width: 14px;
+  height: 14px;
+  color: var(--blue);
+  flex-shrink: 0;
+}
+
+.legal-layer {
+  z-index: 94;
+}
+.legal-panel {
+  position: relative;
+  width: min(860px, 100%);
+  max-height: 88vh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: clamp(1.5rem, 4vw, 2.75rem);
+  border: 1px solid #e2e5e9;
+  background: #fff;
+  color: #17191d;
+  box-shadow: 0 32px 100px rgb(23 25 29 / 24%);
+  opacity: 0;
+  transition: opacity .25s ease;
+}
+.modal-layer.is-open .legal-panel {
+  opacity: 1;
+}
+.legal-modal-header {
+  padding-bottom: 1.35rem;
+  border-bottom: 1px solid #e2e5e9;
+}
+.legal-modal-title {
+  margin: .5rem 2.5rem .85rem 0;
+  font-size: clamp(1.85rem, 4vw, 2.7rem);
+  line-height: 1.05;
+}
+html[dir="rtl"] .legal-modal-title {
+  margin: .5rem 0 .85rem 2.5rem;
+}
+.legal-meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem 1.75rem;
+  padding: .75rem 1rem;
+  border: 1px solid #e2e5e9;
+  background: #f5f6f8;
+  color: #4b5260;
+  font-size: .78rem;
+}
+.legal-meta-bar strong {
+  color: #17191d;
+}
+.legal-meta-bar a {
+  color: var(--blue-deep);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.legal-ref-note {
+  margin: .85rem 0 0;
+  color: #6b7079;
+  font-size: .78rem;
+  font-style: italic;
+}
+.legal-ref-note:empty {
+  display: none;
+}
+.legal-document {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  font-family: "Inter", sans-serif;
+  text-align: left;
+}
+.legal-intro {
+  margin: 0;
+  padding: 1rem 1.15rem;
+  border-left: 3px solid var(--blue);
+  background: #f8fafc;
+  color: #2b303a;
+  font-size: .88rem;
+  line-height: 1.75;
+}
+.legal-article {
+  padding-top: 1.25rem;
+  border-top: 1px solid #eceff3;
+}
+.legal-article:first-of-type {
+  padding-top: 0;
+  border-top: 0;
+}
+.legal-article h3 {
+  display: flex;
+  align-items: baseline;
+  gap: .65rem;
+  margin: 0 0 .65rem;
+  color: #17191d;
+  font-family: "Outfit", "Inter", sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -.015em;
+}
+.legal-article h3 span {
+  color: var(--blue);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: .74rem;
+  font-weight: 700;
+}
+.legal-article p {
+  margin: .55rem 0 0;
+  color: #434954;
+  font-size: .86rem;
+  line-height: 1.78;
+}
+.legal-article p:first-of-type {
+  margin-top: 0;
+}
+.legal-article a {
+  color: var(--blue-deep);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.legal-article a:hover {
+  color: var(--blue);
+}
+.legal-list {
+  display: grid;
+  gap: .45rem;
+  margin: .75rem 0 0;
+  padding: .95rem 1.15rem;
+  list-style: none;
+  border: 1px solid #e6eaf0;
+  background: #fafbfc;
+  color: #363c46;
+  font-size: .85rem;
+  line-height: 1.65;
+}
+.legal-list strong {
+  color: #17191d;
+}
+.legal-contact-card {
+  display: grid;
+  gap: .35rem;
+  margin-top: .75rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid #d7e4f8;
+  background: #f3f8ff;
+  color: #2b303a;
+  font-size: .86rem;
+  line-height: 1.65;
+}
+.legal-contact-card strong {
+  color: var(--blue-deep);
+  font-size: .92rem;
+}
+
+/* Dedicated CGU / CGV Page & Partner Form Acceptance Checkbox */
+.form-checkbox-field {
+  display: flex;
+  align-items: flex-start;
+  gap: .65rem;
+  margin-top: 1.2rem;
+  padding: .9rem 1rem;
+  border: 1px solid #e2e5e9;
+  background: #f8fafc;
+  color: #323842;
+  font-size: .82rem;
+  line-height: 1.6;
+  cursor: pointer;
+}
+.form-checkbox-field input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  margin-top: .18rem;
+  accent-color: var(--blue);
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.form-checkbox-field a {
+  color: var(--blue-deep);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.form-checkbox-field a:hover {
+  color: var(--blue);
+}
+
+.cgv-hero-shell {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.75rem 2.5rem;
+}
+.cgv-meta-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem 1.25rem;
+  margin-top: 1.25rem;
+  color: #cfe4ff;
+  font-size: .78rem;
+}
+.cgv-meta-chips strong {
+  color: #fff;
+}
+.cgv-ref-note {
+  margin: .85rem 0 0;
+  color: #9ed0ff;
+  font-size: .8rem;
+  font-style: italic;
+}
+.cgv-ref-note:empty {
+  display: none;
+}
+.cgv-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+}
+.cgv-content-section {
+  padding: clamp(2.5rem, 5vw, 4.25rem) max(5vw, calc((100vw - 1200px) / 2)) clamp(4rem, 7vw, 6rem);
+}
+.cgv-layout {
+  display: grid;
+  grid-template-columns: minmax(240px, 290px) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1.5rem, 3.5vw, 2.75rem);
+}
+.cgv-toc-aside {
+  position: sticky;
+  top: 6.25rem;
+}
+.cgv-toc-card {
+  padding: 1.35rem;
+  border: 1px solid #e2e5e9;
+  background: #fff;
+  max-height: calc(100vh - 8rem);
+  overflow-y: auto;
+}
+.cgv-toc-card .eyebrow {
+  margin: 0 0 .85rem;
+}
+.cgv-toc-nav {
+  display: grid;
+  gap: .2rem;
+}
+.cgv-toc-nav a {
+  display: flex;
+  align-items: baseline;
+  gap: .55rem;
+  padding: .42rem .55rem;
+  color: #49505a;
+  font-size: .76rem;
+  line-height: 1.35;
+  transition: background .18s ease, color .18s ease;
+}
+.cgv-toc-nav a span {
+  color: var(--blue);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: .68rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.cgv-toc-nav a:hover {
+  background: #edf5ff;
+  color: var(--blue-deep);
+}
+.cgv-document-card {
+  display: grid;
+  gap: 1.6rem;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border: 1px solid #e2e5e9;
+  background: #fff;
+  font-family: "Inter", sans-serif;
+  text-align: left;
+}
+.cgv-document-card .legal-article {
+  scroll-margin-top: 104px;
+}
+.cgv-doc-header {
+  display: grid;
+  gap: .85rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #e2e5e9;
+}
+.cgv-doc-brand {
+  margin: 0;
+  color: var(--blue);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: .74rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+.cgv-doc-header h2 {
+  margin: 0;
+  color: #17191d;
+  font-family: "Outfit", "Inter", sans-serif;
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  line-height: 1.1;
+}
+.cgv-doc-sub {
+  margin: 0;
+  color: #555b65;
+  font-size: .88rem;
+  font-weight: 500;
+}
+.legal-bullets {
+  display: grid;
+  gap: .4rem;
+  margin: .65rem 0;
+  padding-left: 1.25rem;
+  color: #434954;
+  font-size: .86rem;
+  line-height: 1.7;
+}
+.cgv-signature-card {
+  margin-top: .5rem;
+}
+
+@media (max-width: 960px) {
+  .cgv-layout {
+    grid-template-columns: 1fr;
+  }
+  .cgv-toc-aside {
+    position: static;
+  }
+  .cgv-toc-card {
+    max-height: none;
+  }
+  .cgv-toc-nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .cgv-toc-nav {
+    grid-template-columns: 1fr;
+  }
+  .cgv-hero-actions .button {
+    width: 100%;
+  }
+}
+
+@media print {
+  .site-header,
+  .cgv-hero,
+  .cgv-toc-aside,
+  .site-footer {
+    display: none !important;
+  }
+  body,
+  .partner-page-body,
+  .partner-page-main,
+  .cgv-content-section {
+    background: #fff !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  .cgv-layout {
+    display: block !important;
+  }
+  .cgv-document-card {
+    border: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+  }
+  .legal-article {
+    break-inside: avoid;
   }
 }

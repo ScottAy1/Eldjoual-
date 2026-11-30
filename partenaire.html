@@ -201,7 +201,7 @@
                 <input id="address" name="address" type="text" required autocomplete="street-address" data-i18n-placeholder="form.addressPh" placeholder="Rue, commune, code postal">
               </div>
 
-              <div class="form-field">
+              <div class="form-field form-field-full">
                 <label for="activity"><span data-i18n="form.activity">Type d’activité</span> *</label>
                 <select id="activity" name="activity" required>
                   <option value="" data-i18n="form.activityPlaceholder">Sélectionnez un secteur</option>
@@ -214,11 +214,6 @@
                 </select>
               </div>
 
-              <div class="form-field">
-                <label for="taxId" data-i18n="form.taxId">Registre de commerce / NIF (optionnel)</label>
-                <input id="taxId" name="taxId" type="text" class="ltr-num" data-i18n-placeholder="form.taxIdPh" placeholder="RC ou NIF">
-              </div>
-
               <div class="form-field form-field-full">
                 <label for="needs" data-i18n="form.needs">Produits &amp; volumes souhaités</label>
                 <input id="needs" name="needs" type="text" data-i18n-placeholder="form.needsPh" placeholder="Ex. Gamme Galaxy A, accessoires originaux, quantité mensuelle estimée...">
@@ -229,6 +224,11 @@
                 <textarea id="message" name="message" rows="4" data-i18n-placeholder="form.messagePh" placeholder="Présentez votre activité et vos besoins commerciaux..."></textarea>
               </div>
             </div>
+
+            <label class="form-checkbox-field" for="acceptCgv">
+              <input id="acceptCgv" name="acceptCgv" type="checkbox" required>
+              <span data-i18n-html="form.acceptCgv">J’ai pris connaissance et j’accepte les <a href="conditions-generales.html" target="_blank" rel="noopener noreferrer">Conditions Générales d’Utilisation et de Vente (CGU/CGV)</a> d’EL DJOUAL DISTRIBUTION. *</span>
+            </label>
 
             <p id="formError" class="form-error" role="alert" hidden></p>
 
@@ -267,7 +267,10 @@
   <footer class="site-footer">
     <div class="footer-bottom">
       <span>© 2026 EL DJOUAL DISTRIBUTION</span>
-      <a href="index.html" data-i18n="hero.back">Retour au site</a>
+      <div class="footer-bottom-actions">
+        <a href="conditions-generales.html" class="footer-legal-btn" data-i18n="footer.cgv">CGU / CGV</a>
+        <a href="index.html" data-i18n="hero.back">Retour au site</a>
+      </div>
     </div>
   </footer>
 

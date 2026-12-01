@@ -266,6 +266,7 @@
         catalogue: "Catalogue",
         accessories: "Accessoires",
         partners: "Partenaires",
+        about: "À propos de nous",
         becomePartner: "Devenir partenaire",
         selection: "Sélection Galaxy",
         contact: "Contact",
@@ -538,6 +539,7 @@
         catalogue: "Catalogue",
         accessories: "Accessories",
         partners: "Partners",
+        about: "About us",
         becomePartner: "Become a partner",
         selection: "Galaxy Lineup",
         contact: "Contact",
@@ -936,6 +938,7 @@
         catalogue: "الكتالوج",
         accessories: "الإكسسوارات",
         partners: "شركاؤنا",
+        about: "من نحن",
         becomePartner: "كن شريكاً لنا",
         selection: "تشكيلة Galaxy",
         contact: "اتصل بنا",
@@ -1400,6 +1403,7 @@
     `).join("");
 
     showHero(activeIndex, false);
+    startHeroTimer();
   }
 
   function showHero(index, animate = true) {
@@ -1434,7 +1438,9 @@
     const loader = $("#heroLoaderFill");
     if (loader) {
       loader.classList.remove("is-running");
-      loader.style.width = `${((heroIndex + 1) / slides.length) * 100}%`;
+      void loader.offsetWidth;
+      if (!reducedMotion) loader.classList.add("is-running");
+      else loader.style.width = `${((heroIndex + 1) / slides.length) * 100}%`;
     }
 
     if (animate) {
@@ -1456,6 +1462,8 @@
 
   function startHeroTimer() {
     window.clearInterval(heroTimer);
+    if (reducedMotion) return;
+    heroTimer = window.setInterval(() => showHero(heroIndex + 1), 15000);
   }
 
   const heroStage = $("#accueil");
@@ -1668,6 +1676,8 @@
     modal.classList.toggle("is-open", open);
     modal.setAttribute("aria-hidden", String(!open));
     setScrollLocked(open);
+    if (open) window.clearInterval(heroTimer);
+    else if (!$$(".modal-layer.is-open").length) startHeroTimer();
   }
 
   function closePhone() {
@@ -2001,10 +2011,15 @@
 
   function initAboutModal() {
     const modal = $("#aboutModal");
-    const trigger = $("#openAbout");
-    if (!modal || !trigger) return;
+    if (!modal) return;
 
-    trigger.addEventListener("click", openAboutModal);
+    ["#openAbout", "#navAbout", "#mobileAbout"].forEach(selector => {
+      const btn = $(selector);
+      if (btn) btn.addEventListener("click", openAboutModal);
+    });
+    if (window.location.hash === "#about") {
+      openAboutModal();
+    }
     $("#closeAbout").addEventListener("click", closeAboutModal);
     $("#closeAbout").addEventListener("pointerdown", event => {
       if (event.button === 0) {

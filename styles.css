@@ -393,7 +393,8 @@ img { display: block; max-width: 100%; }
   overflow: hidden;
   background: #111827;
 }
-.hero-loader-track i { display: block; width: 25%; height: 100%; background: #0381fe; transition: width .45s var(--ease-out); }
+.hero-loader-track i { display: block; width: 0; height: 100%; background: #0381fe; }
+.hero-loader-track i.is-running { animation: heroLoadProgress 15s linear forwards; }
 .hero-mission-card {
   position: absolute;
   right: max(6vw, calc((100vw - 1200px) / 2));
@@ -447,8 +448,8 @@ img { display: block; max-width: 100%; }
 .progress-number { color: rgb(255 255 255 / 56%); font-size: .6rem; font-weight: 700; }
 .progress-track.is-active .progress-number { color: #0381fe; }
 .progress-name { overflow: hidden; font-size: .56rem; font-weight: 700; letter-spacing: .05em; text-overflow: ellipsis; white-space: nowrap; }
-.progress-fill { position: absolute; inset: auto auto -1px 0; width: 0; height: 3px; background: #0381fe; transition: width .35s var(--ease-out); }
-.progress-track.is-active .progress-fill { width: 100%; }
+.progress-fill { position: absolute; inset: auto auto -1px 0; width: 0; height: 3px; background: #0381fe; }
+.progress-track.is-active .progress-fill { animation: heroLoadProgress 15s linear forwards; }
 .hero-controls { display: flex; gap: .45rem; }
 .hero-controls button {
   width: 38px;
@@ -1484,8 +1485,8 @@ html[lang="ar"] .hero-about-btn {
   padding-top: .55rem;
 }
 .nav-pill {
-  width: min(1240px, 100%);
-  gap: .7rem;
+  width: min(1280px, 100%);
+  gap: .65rem;
   transition: box-shadow .25s ease, border-color .25s ease, background .25s ease;
 }
 .site-header.is-scrolled .nav-pill {
@@ -1494,7 +1495,7 @@ html[lang="ar"] .hero-about-btn {
   box-shadow: 0 14px 36px rgb(23 25 29 / 14%);
 }
 .nav-links {
-  gap: clamp(.85rem, 2.2vw, 2rem);
+  gap: clamp(.65rem, 1.5vw, 1.45rem);
 }
 .lang-switch {
   display: inline-flex;

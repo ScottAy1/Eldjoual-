@@ -1439,8 +1439,7 @@
     if (loader) {
       loader.classList.remove("is-running");
       void loader.offsetWidth;
-      if (!reducedMotion) loader.classList.add("is-running");
-      else loader.style.width = `${((heroIndex + 1) / slides.length) * 100}%`;
+      loader.classList.add("is-running");
     }
 
     if (animate) {
@@ -1458,12 +1457,19 @@
         { y: 0, opacity: 1, duration: 0.75, stagger: 0.07, ease: "power3.out", overwrite: true }
       );
     }
+
+    if (!$$(".modal-layer.is-open").length) {
+      startHeroTimer();
+    }
   }
 
   function startHeroTimer() {
-    window.clearInterval(heroTimer);
-    if (reducedMotion) return;
-    heroTimer = window.setInterval(() => showHero(heroIndex + 1), 15000);
+    window.clearTimeout(heroTimer);
+    heroTimer = window.setTimeout(() => {
+      if (!$$(".modal-layer.is-open").length) {
+        showHero(heroIndex + 1, true);
+      }
+    }, 15000);
   }
 
   const heroStage = $("#accueil");
@@ -1676,7 +1682,7 @@
     modal.classList.toggle("is-open", open);
     modal.setAttribute("aria-hidden", String(!open));
     setScrollLocked(open);
-    if (open) window.clearInterval(heroTimer);
+    if (open) window.clearTimeout(heroTimer);
     else if (!$$(".modal-layer.is-open").length) startHeroTimer();
   }
 
